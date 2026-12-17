@@ -1,0 +1,8 @@
+{
+  "name": "nse-trader-skills",
+  "description": "10 Claude skills for swing and intraday trading on the NSE (India) with Upstox market data: scanner, news and announcements, entry timer, exit planner, time machine, risk manager, budget manager, paper ticket desk, alerts and a bulk/block deals tracker. Paper trading only: nothing here can place an order.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-skills", "nse", "india", "upstox", "swing-trading", "paper-trading"],
+  "skills": "./"
+}

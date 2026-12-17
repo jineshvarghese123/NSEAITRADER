@@ -1,0 +1,6 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "nse-trader-skills",
+  "description": "NSE (India) adaptation of the Day Trader skill pack: Upstox data, paper tickets only",
+  "plugins": [{"name": "nse-trader-skills", "description": "Ten NSE trading skills, paper only.", "source": "./", "category": "productivity"}]
+}
