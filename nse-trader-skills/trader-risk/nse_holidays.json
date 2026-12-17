@@ -1,0 +1,14 @@
+{
+  "_note": "UNVERIFIED. Only dates that follow a fixed rule are listed for 2026 (Republic Day, Good Friday, Ambedkar Jayanti, Maharashtra Day, Gandhi Jayanti, Christmas). The festival holidays (Holi, Ram Navami, Mahavir Jayanti, Bakri Id, Muharram, Ganesh Chaturthi, Dussehra, Diwali Balipratipada, Guru Nanak Jayanti...) change by year: copy the list from nseindia.com > Resources > Exchange Communication > Holidays (the 2026 trading-holidays circular) into 'dates' and set 'verified' to true. Until then the tools print a warning on every calendar answer.",
+  "verified": false,
+  "years": [2026],
+  "dates": {
+    "2026-01-26": "Republic Day",
+    "2026-04-03": "Good Friday",
+    "2026-04-14": "Dr. Ambedkar Jayanti",
+    "2026-05-01": "Maharashtra Day",
+    "2026-10-02": "Mahatma Gandhi Jayanti",
+    "2026-12-25": "Christmas"
+  },
+  "special_sessions": {}
+}

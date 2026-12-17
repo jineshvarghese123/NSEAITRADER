@@ -1,0 +1,5 @@
+trader/
+_upstream/
+__pycache__/
+*.pyc
+.claude/

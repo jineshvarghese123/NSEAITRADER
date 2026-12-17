@@ -1,0 +1,5 @@
+[
+ {"symbol":"DEMOUP","desc":"Outcome of Board Meeting","an_dt":"17-Dec-2026 09:40:00","attchmntText":"SYNTHETIC: Board approved unaudited financial results for the quarter and an interim dividend.","attchmntFile":"https://example.invalid/synthetic-1.pdf"},
+ {"symbol":"DEMOUP","desc":"Analysts/Institutional Investor Meet/Con. Call Updates","an_dt":"16-Dec-2026 18:05:00","attchmntText":"SYNTHETIC: schedule of analyst meet","attchmntFile":"https://example.invalid/synthetic-2.pdf"},
+ {"symbol":"DEMOUP","desc":"Appointment of Director","an_dt":"01-Nov-2026 10:00:00","attchmntText":"SYNTHETIC: old item","attchmntFile":""}
+]
